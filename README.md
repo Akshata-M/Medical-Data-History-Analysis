@@ -26,5 +26,4 @@ This project focuses on analyzing healthcare data to understand patient demograp
 - Query Results
 - Project Documentation
 
-## Author
-Data Analytics Project
+
